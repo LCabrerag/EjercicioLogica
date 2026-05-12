@@ -1,0 +1,32 @@
+.container-resp {
+
+    background-color: bisque;
+    text-align: center;
+    padding: 0.1rem;
+    font-size: 2rem;
+}
+
+.container-input {
+    padding: 1.2rem;
+    display: flex;
+    background-color: bisque;
+    flex-wrap: wrap;
+}
+
+.container-input input {
+    flex: 1;
+    padding: 0.3rem;
+    border-radius: 0.4rem;
+}
+
+.container-input button {
+    margin-left: 1rem;
+    border-radius: 0.4rem;
+    background-color: burlywood;
+    border-color: burlywood;
+}
+
+h1 {
+    text-align: center;
+    
+}
